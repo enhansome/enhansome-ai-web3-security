@@ -178,7 +178,7 @@
                 "open_issues": 0,
                 "owner": "DarkNavySecurity",
                 "repo": "web3-skills",
-                "stars": 119,
+                "stars": 120,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:37:05.964Z"
@@ -199,7 +199,28 @@
                 "open_issues": 0,
                 "owner": "DarkNavySecurity",
                 "repo": "web3-skills",
-                "stars": 119,
+                "stars": 120,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T15:37:05.964Z"
+            },
+            {
+              "node_type": "item",
+              "title": "GPTScan",
+              "description": "(CLI) - First GPT + static analysis hybrid for logic vulnerability detection. Published ICSE 2024.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "ICSE'24 GPTScan: Detecting Logic Vulnerabilities in Smart Contracts by Combining GPT with Program Analysis",
+                "homepage": "https://dl.acm.org/doi/abs/10.1145/3597503.3639117",
+                "id": 807200241,
+                "language": "Java",
+                "license": "AGPL-3.0",
+                "last_commit": "2024-12-11T12:47:06Z",
+                "open_issues": 5,
+                "owner": "GPTScan",
+                "repo": "GPTScan",
+                "stars": 110,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:37:05.964Z"
@@ -221,27 +242,6 @@
                 "owner": "kadenzipfel",
                 "repo": "scv-scan",
                 "stars": 110,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T15:37:05.964Z"
-            },
-            {
-              "node_type": "item",
-              "title": "GPTScan",
-              "description": "(CLI) - First GPT + static analysis hybrid for logic vulnerability detection. Published ICSE 2024.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "ICSE'24 GPTScan: Detecting Logic Vulnerabilities in Smart Contracts by Combining GPT with Program Analysis",
-                "homepage": "https://dl.acm.org/doi/abs/10.1145/3597503.3639117",
-                "id": 807200241,
-                "language": "Java",
-                "license": "AGPL-3.0",
-                "last_commit": "2024-12-11T12:47:06Z",
-                "open_issues": 5,
-                "owner": "GPTScan",
-                "repo": "GPTScan",
-                "stars": 109,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:37:05.964Z"
@@ -350,7 +350,7 @@
             "open_issues": 178,
             "owner": "trailofbits",
             "repo": "skills",
-            "stars": 8488,
+            "stars": 8521,
             "topics": [
               "agent-skills"
             ]
@@ -369,7 +369,7 @@
             "id": 937552130,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-10-26T12:24:27Z",
+            "last_commit": "2026-11-30T10:37:00Z",
             "open_issues": 51,
             "owner": "Certora",
             "repo": "CertoraProver",
@@ -426,7 +426,7 @@
             "open_issues": 2,
             "owner": "quillai-network",
             "repo": "quillshield_skills",
-            "stars": 136,
+            "stars": 137,
             "topics": [
               "claude-plugin",
               "defi-security",
@@ -452,7 +452,7 @@
             "open_issues": 0,
             "owner": "DarkNavySecurity",
             "repo": "web3-skills",
-            "stars": 119,
+            "stars": 120,
             "topics": []
           },
           "first_seen": "2026-08-28T15:37:05.964Z"
@@ -659,7 +659,7 @@
                 "open_issues": 12,
                 "owner": "paradigmxyz",
                 "repo": "evmbench",
-                "stars": 472,
+                "stars": 473,
                 "topics": [
                   "agents",
                   "ai",
@@ -693,7 +693,7 @@
                 "open_issues": 5,
                 "owner": "safety-research",
                 "repo": "SCONE-bench",
-                "stars": 190,
+                "stars": 189,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:37:05.964Z"
@@ -866,7 +866,7 @@
                 "open_issues": 0,
                 "owner": "acorn421",
                 "repo": "awesome-smart-contract-datasets",
-                "stars": 72,
+                "stars": 73,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -920,7 +920,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T12:27:08.942Z",
+    "last_updated": "2026-11-30T14:17:33.689Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated, verified list of AI-powered tools for smart contract and blockchain security",
