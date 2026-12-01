@@ -21,7 +21,7 @@
                 "open_issues": 23,
                 "owner": "pashov",
                 "repo": "skills",
-                "stars": 1330,
+                "stars": 1333,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -346,11 +346,11 @@
             "id": 1134447175,
             "language": "Python",
             "license": "CC-BY-SA-4.0",
-            "last_commit": "2026-11-27T20:59:28Z",
-            "open_issues": 178,
+            "last_commit": "2026-12-01T15:50:04Z",
+            "open_issues": 180,
             "owner": "trailofbits",
             "repo": "skills",
-            "stars": 8521,
+            "stars": 8582,
             "topics": [
               "agent-skills"
             ]
@@ -373,7 +373,7 @@
             "open_issues": 51,
             "owner": "Certora",
             "repo": "CertoraProver",
-            "stars": 343,
+            "stars": 344,
             "topics": [
               "blockchain",
               "certora",
@@ -896,7 +896,7 @@
                 "open_issues": 0,
                 "owner": "shenyimings",
                 "repo": "FORGE-Artifacts",
-                "stars": 44,
+                "stars": 45,
                 "topics": [
                   "benchmark",
                   "blockchain",
@@ -920,7 +920,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T14:17:33.689Z",
+    "last_updated": "2026-12-01T21:52:11.630Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated, verified list of AI-powered tools for smart contract and blockchain security",
