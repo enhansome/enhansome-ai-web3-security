@@ -21,7 +21,7 @@
                 "open_issues": 23,
                 "owner": "pashov",
                 "repo": "skills",
-                "stars": 1333,
+                "stars": 1334,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -78,7 +78,7 @@
                 "open_issues": 8,
                 "owner": "PlamenTSV",
                 "repo": "plamen",
-                "stars": 320,
+                "stars": 321,
                 "topics": [
                   "ai-agent",
                   "aptos",
@@ -346,11 +346,11 @@
             "id": 1134447175,
             "language": "Python",
             "license": "CC-BY-SA-4.0",
-            "last_commit": "2026-12-01T15:50:04Z",
+            "last_commit": "2026-12-02T16:36:49Z",
             "open_issues": 180,
             "owner": "trailofbits",
             "repo": "skills",
-            "stars": 8582,
+            "stars": 8620,
             "topics": [
               "agent-skills"
             ]
@@ -470,7 +470,7 @@
             "language": "Python",
             "license": "AGPL-3.0",
             "last_commit": "2026-05-19T22:18:12Z",
-            "open_issues": 17,
+            "open_issues": 18,
             "owner": "trailofbits",
             "repo": "slither-mcp",
             "stars": 99,
@@ -920,7 +920,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T21:52:11.630Z",
+    "last_updated": "2026-12-03T02:59:16.748Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated, verified list of AI-powered tools for smart contract and blockchain security",
@@ -932,7 +932,7 @@
       "open_issues": 3,
       "owner": "marchev",
       "repo": "awesome-ai-web3-security",
-      "stars": 122,
+      "stars": 123,
       "topics": [
         "awesome",
         "awesome-list"
