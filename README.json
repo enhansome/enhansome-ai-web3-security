@@ -17,11 +17,11 @@
                 "id": 1165212299,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-10-21T09:22:05Z",
-                "open_issues": 23,
+                "last_commit": "2026-12-28T13:41:48Z",
+                "open_issues": 4,
                 "owner": "pashov",
                 "repo": "skills",
-                "stars": 1334,
+                "stars": 1372,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -57,7 +57,7 @@
                 "open_issues": 18,
                 "owner": "scabench-org",
                 "repo": "hound",
-                "stars": 840,
+                "stars": 879,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:37:05.964Z"
@@ -75,10 +75,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-09-26T14:21:07Z",
-                "open_issues": 8,
+                "open_issues": 7,
                 "owner": "PlamenTSV",
                 "repo": "plamen",
-                "stars": 321,
+                "stars": 323,
                 "topics": [
                   "ai-agent",
                   "aptos",
@@ -110,7 +110,7 @@
                 "open_issues": 2,
                 "owner": "0xiehnnkta",
                 "repo": "nemesis-auditor",
-                "stars": 253,
+                "stars": 257,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:37:05.964Z"
@@ -127,11 +127,11 @@
                 "id": 925651676,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T12:18:10Z",
+                "last_commit": "2026-12-31T10:43:32Z",
                 "open_issues": 0,
                 "owner": "forefy",
                 "repo": ".context",
-                "stars": 156,
+                "stars": 164,
                 "topics": [
                   "ai-security",
                   "ai-skills",
@@ -178,7 +178,7 @@
                 "open_issues": 0,
                 "owner": "DarkNavySecurity",
                 "repo": "web3-skills",
-                "stars": 120,
+                "stars": 124,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:37:05.964Z"
@@ -199,7 +199,7 @@
                 "open_issues": 0,
                 "owner": "DarkNavySecurity",
                 "repo": "web3-skills",
-                "stars": 120,
+                "stars": 124,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:37:05.964Z"
@@ -220,7 +220,7 @@
                 "open_issues": 5,
                 "owner": "GPTScan",
                 "repo": "GPTScan",
-                "stars": 110,
+                "stars": 112,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:37:05.964Z"
@@ -241,7 +241,7 @@
                 "open_issues": 0,
                 "owner": "kadenzipfel",
                 "repo": "scv-scan",
-                "stars": 110,
+                "stars": 111,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:37:05.964Z"
@@ -262,7 +262,7 @@
                 "open_issues": 5,
                 "owner": "alt-research2",
                 "repo": "SolidityGuard",
-                "stars": 104,
+                "stars": 103,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:37:05.964Z"
@@ -283,7 +283,7 @@
                 "open_issues": 0,
                 "owner": "l33tdawg",
                 "repo": "aether",
-                "stars": 72,
+                "stars": 73,
                 "topics": [
                   "ai",
                   "audit",
@@ -346,11 +346,11 @@
             "id": 1134447175,
             "language": "Python",
             "license": "CC-BY-SA-4.0",
-            "last_commit": "2026-12-02T16:36:49Z",
-            "open_issues": 180,
+            "last_commit": "2026-12-30T16:33:07Z",
+            "open_issues": 200,
             "owner": "trailofbits",
             "repo": "skills",
-            "stars": 8620,
+            "stars": 9269,
             "topics": [
               "agent-skills"
             ]
@@ -369,11 +369,11 @@
             "id": 937552130,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T10:37:00Z",
-            "open_issues": 51,
+            "last_commit": "2026-12-15T12:17:00Z",
+            "open_issues": 45,
             "owner": "Certora",
             "repo": "CertoraProver",
-            "stars": 344,
+            "stars": 351,
             "topics": [
               "blockchain",
               "certora",
@@ -405,7 +405,7 @@
             "open_issues": 1,
             "owner": "marchev",
             "repo": "claudit",
-            "stars": 157,
+            "stars": 158,
             "topics": []
           },
           "first_seen": "2026-08-28T15:37:05.964Z"
@@ -418,15 +418,15 @@
           "repo_info": {
             "archived": false,
             "description": "Structured skills for smart contract security audits. Infers state invariants, detects semantic guard gaps, models flash loan + oracle attack chains, simulates adversarial exploits, and scores findings.",
-            "homepage": null,
+            "homepage": "https://shield.quillaudits.com",
             "id": 1151327123,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-24T00:25:17Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-15T09:13:19Z",
+            "open_issues": 7,
             "owner": "quillai-network",
             "repo": "quillshield_skills",
-            "stars": 137,
+            "stars": 139,
             "topics": [
               "claude-plugin",
               "defi-security",
@@ -452,7 +452,7 @@
             "open_issues": 0,
             "owner": "DarkNavySecurity",
             "repo": "web3-skills",
-            "stars": 120,
+            "stars": 124,
             "topics": []
           },
           "first_seen": "2026-08-28T15:37:05.964Z"
@@ -469,11 +469,11 @@
             "id": 1044418317,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-05-19T22:18:12Z",
-            "open_issues": 18,
+            "last_commit": "2026-12-27T08:36:52Z",
+            "open_issues": 5,
             "owner": "trailofbits",
             "repo": "slither-mcp",
-            "stars": 99,
+            "stars": 100,
             "topics": [
               "ethereum",
               "mcp",
@@ -525,7 +525,7 @@
             "open_issues": 0,
             "owner": "cholakovvv",
             "repo": "foundry-poc-mainnet-fork",
-            "stars": 77,
+            "stars": 76,
             "topics": []
           },
           "first_seen": "2026-08-28T15:37:05.964Z"
@@ -546,7 +546,7 @@
             "open_issues": 1,
             "owner": "zerocoolailabs",
             "repo": "ZeroSkills",
-            "stars": 60,
+            "stars": 63,
             "topics": []
           },
           "first_seen": "2026-08-28T15:37:05.964Z"
@@ -567,7 +567,7 @@
             "open_issues": 0,
             "owner": "CDSecurity",
             "repo": "cdsecurity-skills",
-            "stars": 55,
+            "stars": 57,
             "topics": []
           },
           "first_seen": "2026-08-28T15:37:05.964Z"
@@ -588,7 +588,7 @@
             "open_issues": 2,
             "owner": "columbia",
             "repo": "SmartInv",
-            "stars": 48,
+            "stars": 49,
             "topics": []
           },
           "first_seen": "2026-08-28T15:37:05.964Z"
@@ -630,7 +630,7 @@
             "open_issues": 2,
             "owner": "LLMSmartAudit",
             "repo": "FTSmartAudit",
-            "stars": 31,
+            "stars": 33,
             "topics": []
           },
           "first_seen": "2026-08-28T15:37:05.964Z"
@@ -659,7 +659,7 @@
                 "open_issues": 12,
                 "owner": "paradigmxyz",
                 "repo": "evmbench",
-                "stars": 473,
+                "stars": 477,
                 "topics": [
                   "agents",
                   "ai",
@@ -693,7 +693,7 @@
                 "open_issues": 5,
                 "owner": "safety-research",
                 "repo": "SCONE-bench",
-                "stars": 189,
+                "stars": 188,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:37:05.964Z"
@@ -714,7 +714,7 @@
                 "open_issues": 7,
                 "owner": "OneSavieLabs",
                 "repo": "Bastet",
-                "stars": 124,
+                "stars": 123,
                 "topics": [
                   "n8n",
                   "solidity"
@@ -738,7 +738,7 @@
                 "open_issues": 10,
                 "owner": "scabench-org",
                 "repo": "scabench",
-                "stars": 120,
+                "stars": 119,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:37:05.964Z"
@@ -783,11 +783,11 @@
                 "id": 186633437,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-10-27T08:33:18Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-11T18:45:51Z",
+                "open_issues": 3,
                 "owner": "smartbugs",
                 "repo": "smartbugs",
-                "stars": 690,
+                "stars": 688,
                 "topics": [
                   "blockchain",
                   "ethereum",
@@ -866,7 +866,7 @@
                 "open_issues": 0,
                 "owner": "acorn421",
                 "repo": "awesome-smart-contract-datasets",
-                "stars": 73,
+                "stars": 71,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -892,11 +892,11 @@
                 "id": 1006494233,
                 "language": "Solidity",
                 "license": "MIT",
-                "last_commit": "2026-11-09T08:07:39Z",
+                "last_commit": "2026-12-28T03:44:53Z",
                 "open_issues": 0,
                 "owner": "shenyimings",
                 "repo": "FORGE-Artifacts",
-                "stars": 45,
+                "stars": 46,
                 "topics": [
                   "benchmark",
                   "blockchain",
@@ -920,7 +920,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T02:59:16.748Z",
+    "last_updated": "2027-01-02T10:45:17.140Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated, verified list of AI-powered tools for smart contract and blockchain security",
@@ -929,10 +929,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-04-24T07:25:34Z",
-      "open_issues": 3,
+      "open_issues": 9,
       "owner": "marchev",
       "repo": "awesome-ai-web3-security",
-      "stars": 123,
+      "stars": 124,
       "topics": [
         "awesome",
         "awesome-list"
